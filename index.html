@@ -270,34 +270,27 @@
       </div>
     </section>
 
-    <!-- Actualités, Infos & Agenda Illiwap -->
+    <!-- Actualités & Infos Illiwap -->
     <section id="actualites" aria-labelledby="titre-actus">
-      <h2 id="titre-actus" class="section-title">Actualités, Infos & Agenda (Illiwap)</h2>
-      <div class="grid">
-        <article class="card">
-          <div class="meta">Actualités</div>
-          <h3>Ciné parc — Hiver 2027</h3>
-          <p>Deux séances programmées à 20h00 : <strong>jeudi 21 janvier 2027</strong> et <strong>jeudi 11 février 2027</strong>. Un moment convivial en famille ou entre voisins.</p>
-          <a href="https://www.st-georges-lagricol.com/" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.8rem;color:var(--primary);font-weight:600;text-decoration:none;font-size:0.9rem;">Toutes les actus →</a>
-        </article>
+      <h2 id="titre-actus" class="section-title">Actualités & Infos Illiwap</h2>
+      <div class="card" style="padding:0; overflow:hidden; border-top: 3px solid var(--primary);">
+        <iframe
+          src="https://www.st-georges-lagricol.com/"
+          title="Actualités & Infos Illiwap - Saint-Georges-Lagricol"
+          style="width:100%; height:420px; border:0; display:block;"
+          loading="lazy"></iframe>
+      </div>
+    </section>
 
-        <article class="card">
-          <div class="meta">Infos & Alertes</div>
-          <h3>Arrêté de circulation</h3>
-          <p>Restriction temporaire de circulation entre <strong>Mondouilloux et l'Estrade</strong> (publié le 18/12/2026). Merci de respecter la signalisation en place.</p>
-          <a href="https://www.st-georges-lagricol.com/" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.8rem;color:var(--primary);font-weight:600;text-decoration:none;font-size:0.9rem;">Voir les infos →</a>
-        </article>
-
-        <article class="card">
-          <div class="meta">Agenda · Événements</div>
-          <h3>Prochains rendez-vous</h3>
-          <ul style="list-style:none;margin-top:0.4rem;display:flex;flex-direction:column;gap:0.55rem;font-size:0.95rem;color:var(--muted);">
-            <li><strong style="color:var(--primary-dark);">21 janv. 2027 :</strong> Ciné parc (20h00)</li>
-            <li><strong style="color:var(--primary-dark);">11 févr. 2027 :</strong> Ciné parc (20h00)</li>
-            <li><strong style="color:var(--primary-dark);">1er mai 2027 :</strong> Événement (réservation)</li>
-          </ul>
-          <a href="https://www.st-georges-lagricol.com/" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.8rem;color:var(--primary);font-weight:600;text-decoration:none;font-size:0.9rem;">Tout l'agenda →</a>
-        </article>
+    <!-- Agenda & Événements Illiwap -->
+    <section id="agenda" aria-labelledby="titre-agenda">
+      <h2 id="titre-agenda" class="section-title">Agenda & Événements Illiwap</h2>
+      <div class="card" style="padding:0; overflow:hidden; border-top: 3px solid var(--primary);">
+        <iframe
+          src="https://www.st-georges-lagricol.com/"
+          title="Agenda & Événements Illiwap - Saint-Georges-Lagricol"
+          style="width:100%; height:480px; border:0; display:block;"
+          loading="lazy"></iframe>
       </div>
     </section>
 
@@ -336,7 +329,7 @@
         script.onload = function () {
           mapEl.innerHTML = '';
           const map = L.map('map').setView([45.2975, 3.8886], 14);
-          L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+          L.tileLayer('https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png', {
             attribution: '&copy; OpenStreetMap'
           }).addTo(map);
           L.marker([45.2975, 3.8886]).addTo(map)
