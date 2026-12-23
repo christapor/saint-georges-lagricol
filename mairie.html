@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Mairie — Saint-Georges-Lagricol (43500)</title>
+  <meta name="description" content="Horaires, coordonnées, conseil municipal et démarches administratives de la mairie de Saint-Georges-Lagricol (Haute-Loire).">
+  <style>
+    :root {
+      --primary: #9a3412;      /* Terracotta */
+      --primary-dark: #7c2d12;
+      --accent: #b45309;       /* Ocre doré */
+      --bg: #faf8f5;           /* Pierre chaude / Lin */
+      --surface: #ffffff;
+      --text: #292524;
+      --muted: #675e59;
+      --border: #e7e2da;
+      --radius: 10px;
+      --shadow: 0 4px 16px rgba(124, 45, 18, 0.07);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+      background: linear-gradient(rgba(250, 248, 245, 0.78), rgba(250, 248, 245, 0.78)), url('fond.webp') center/cover fixed no-repeat;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand strong { font-size: 1.15rem; color: var(--primary-dark); }
+    .brand span { font-size: 0.8rem; color: var(--muted); }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+      font-size: 0.95rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    nav a:hover { background: #f3ece4; color: var(--primary-dark); }
+    nav a.active { background: var(--primary); color: #fff; }
+
+    main {
+      max-width: 1100px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+      flex: 1;
+    }
+
+    .hero-mini {
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 2rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #fef3c7;
+      color: var(--primary-dark);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.6rem;
+    }
+
+    .hero-mini h1 { font-size: 1.9rem; color: var(--primary-dark); margin-bottom: 0.4rem; }
+    .hero-mini p { color: var(--muted); max-width: 720px; }
+
+    .section-title {
+      font-size: 1.35rem;
+      color: var(--primary-dark);
+      margin: 2rem 0 1rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 2px solid var(--accent);
+      display: inline-block;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 1.4rem;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 { color: var(--primary-dark); margin-bottom: 0.65rem; font-size: 1.1rem; }
+    .card p, .card li { font-size: 0.95rem; color: var(--muted); }
+    .card ul { list-style: none; display: flex; flex-direction: column; gap: 0.45rem; }
+    .card strong { color: var(--text); }
+
+    .btn-link {
+      display: inline-block;
+      margin-top: 0.9rem;
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+    .btn-link:hover { text-decoration: underline; }
+
+    footer {
+      background: #292524;
+      color: #e7e2da;
+      text-align: center;
+      padding: 1.25rem;
+      font-size: 0.85rem;
+      margin-top: auto;
+    }
+    footer a { color: #fbbf24; text-decoration: none; }
+
+    @media (max-width: 600px) {
+      .hero-mini h1 { font-size: 1.5rem; }
+      main { padding: 1.25rem 0.9rem 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">
+        <strong>Saint-Georges-Lagricol</strong>
+        <span>Haute-Loire (43500) · Maquette de démonstration</span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="mairie.html" class="active">Mairie</a></li>
+          <li><a href="tourisme.html">Tourisme</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-mini">
+      <span class="badge">Vie municipale · Services</span>
+      <h1>La Mairie de Saint-Georges-Lagricol</h1>
+      <p>Retrouvez les horaires d'accueil, les coordonnées du secrétariat, les démarches courantes ainsi que l'organisation de l'équipe municipale.</p>
+    </section>
+
+    <h2 class="section-title">Horaires &amp; Coordonnées</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Accueil du secrétariat</h3>
+        <ul>
+          <li><strong>Adresse :</strong> 203 Route de l'École, 43500 Saint-Georges-Lagricol</li>
+          <li><strong>Téléphone :</strong> 04 71 03 61 11 (à confirmer)</li>
+          <li><strong>E-mail :</strong> mairie@st-georges-lagricol.fr (à confirmer)</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Horaires d'ouverture</h3>
+        <ul>
+          <li><strong>Lundi :</strong> 9h00 – 12h00 (maquette)</li>
+          <li><strong>Mercredi :</strong> 9h00 – 12h00 (maquette)</li>
+          <li><strong>Vendredi :</strong> 14h00 – 17h00 (maquette)</li>
+        </ul>
+        <p style="margin-top:0.6rem; font-size:0.85rem;"><em>Créneaux à mettre à jour selon les horaires officiels de la commune.</em></p>
+      </article>
+
+      <article class="card">
+        <h3>Conseil municipal</h3>
+        <p>Cette rubrique présentera l'équipe municipale, les commissions et les comptes-rendus des derniers conseils.</p>
+        <ul>
+          <li style="margin-top:0.5rem;"><strong>Délibérations :</strong> archivage PDF par année</li>
+          <li><strong>Bulletin municipal :</strong> consultation en ligne</li>
+        </ul>
+      </article>
+    </div>
+
+    <h2 class="section-title">Démarches &amp; Services</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>État civil &amp; Papiers</h3>
+        <p>Demandes d'actes de naissance, mariage, décès, inscription sur les listes électorales et recensement citoyen.</p>
+        <a class="btn-link" href="https://www.service-public.fr/" target="_blank" rel="noopener">Accéder à Service-Public.fr →</a>
+      </article>
+
+      <article class="card">
+        <h3>Urbanisme</h3>
+        <p>Déclaration préalable de travaux, permis de construire, certificat d'urbanisme et règles locales de construction.</p>
+        <a class="btn-link" href="https://www.service-public.fr/particuliers/vosdroits/N319" target="_blank" rel="noopener">Infos urbanisme →</a>
+      </article>
+
+      <article class="card">
+        <h3>Location de salle &amp; Cimetière</h3>
+        <p>Informations pratiques pour la réservation de la salle communale, les tarifs et les démarches liées au cimetière.</p>
+        <a class="btn-link" href="index.html#agenda">Voir l'agenda communal →</a>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>Maquette de démonstration réalisée par <a href="https://tapordigital.fr" target="_blank" rel="noopener">TaporDigital</a> — Saint-Georges-Lagricol (43500)</p>
+  </footer>
+</body>
+</html>
